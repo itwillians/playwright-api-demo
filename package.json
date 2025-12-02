@@ -1,0 +1,12 @@
+{
+  "name": "playwright-api-demo",
+  "version": "1.0.0",
+  "description": "Simple API testing project using Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  }
+}
